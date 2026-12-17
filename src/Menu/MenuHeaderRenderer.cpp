@@ -33,7 +33,7 @@ namespace
 	TitleRowMetrics RenderTitleRow()
 	{
 		const auto versionStr = Util::GetFormattedVersion(Plugin::VERSION);
-		const auto title = std::format("{} {}", Plugin::DISPLAY_NAME, versionStr);
+		const auto title = std::format("{} v{}", Plugin::DISPLAY_NAME, Plugin::SKX_VERSION);
 		const bool showBuildTag = Plugin::BUILD_DESCRIBE != std::format("v{}", versionStr);
 
 		const ImVec2 origin = ImGui::GetCursorScreenPos();
@@ -56,6 +56,12 @@ namespace
 			ImGui::TextUnformatted(title.c_str());
 
 			metrics = { logoWidth + gap + ImGui::CalcTextSize(title.c_str()).x, rowHeight };
+		}
+
+		if (ImGui::IsMouseHoveringRect(origin, ImVec2(origin.x + metrics.width, origin.y + metrics.height))) {
+			ImGui::SetTooltip("%s v%s par %s\nBase : %s %s\nBasé sur %s\nLicence GPL-3.0",
+				Plugin::DISPLAY_NAME.data(), Plugin::SKX_VERSION.data(), Plugin::SKX_AUTHOR.data(),
+				"Bottled Shaders", versionStr.c_str(), Plugin::SKX_BASED_ON.data());
 		}
 
 		if (showBuildTag) {

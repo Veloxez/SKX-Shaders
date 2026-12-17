@@ -398,7 +398,7 @@ namespace SIE
 			return instance;
 		}
 
-		/** @brief Returns true if the shader type is one Bottled Shaders can replace. */
+		/** @brief Returns true if the shader type is one SKX Shaders can replace. */
 		inline static bool IsSupportedShader(const RE::BSShader::Type type)
 		{
 			return type == RE::BSShader::Type::Lighting ||
@@ -413,7 +413,7 @@ namespace SIE
 			       type == RE::BSShader::Type::ImageSpace;
 		}
 
-		/** @brief Returns true if the shader type is one Bottled Shaders can replace. */
+		/** @brief Returns true if the shader type is one SKX Shaders can replace. */
 		inline static bool IsSupportedShader(const RE::BSShader& shader)
 		{
 			return IsSupportedShader(shader.shaderType.get());
@@ -733,7 +733,7 @@ namespace SIE
 			Skinned = 1 << 1,
 			ModelSpaceNormals = 1 << 2,
 			// flags 3 to 8 are unused by vanilla
-			// Bottled Shaders start
+			// SKX Shaders start
 			TruePbr = 1 << 3,
 			Deferred = 1 << 4,
 			LandscapeSeams = 1 << 5,
@@ -741,7 +741,7 @@ namespace SIE
 			FurShells = 1 << 6,
 			FurShellsDepth = 1 << 7,
 			Reflections = 1 << 8,
-			// Bottled Shaders end
+			// SKX Shaders end
 			Specular = 1 << 9,
 			SoftLighting = 1 << 10,
 			RimLighting = 1 << 11,

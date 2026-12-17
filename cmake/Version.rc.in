@@ -17,11 +17,11 @@ BEGIN
 	BEGIN
 		BLOCK "040904b0"
 		BEGIN
-			VALUE "FileDescription", "@PROJECT_NAME@"
+			VALUE "FileDescription", "SKX Shaders @SKX_VERSION@ (fork of Bottled Shaders)"
 			VALUE "FileVersion", "@PROJECT_VERSION@.0"
 			VALUE "InternalName", "@PROJECT_NAME@"
-			VALUE "LegalCopyright", "GPL-3.0 License"
-			VALUE "ProductName", "@PROJECT_NAME@"
+			VALUE "LegalCopyright", "GPL-3.0 - Skrillex96, InTheBottle, Community Shaders contributors"
+			VALUE "ProductName", "SKX Shaders"
 			VALUE "ProductVersion", "@PROJECT_VERSION@.0"
 		END
 	END

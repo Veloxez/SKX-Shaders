@@ -824,7 +824,7 @@ void Menu::Init()
 }
 
 /**
- * @brief Main UI rendering coordinator for the Bottled Shaders menu
+ * @brief Main UI rendering coordinator for the SKX Shaders menu
  *
  * This method serves as the primary entry point for rendering the entire menu interface.
  * It handles window setup, docking configuration, and delegates rendering to specialized

@@ -142,7 +142,7 @@ namespace
 		if (failed) {
 			ImGui::TextColored(themeSettings.StatusPalette.Error, "%s",
 				I18n::GetSingleton()->Format("overlay.shaders_failed", { { "count", std::to_string(failed) } },
-										"ERROR: {count} shaders failed to compile. Check installation and BottledShaders.log")
+										"ERROR: {count} shaders failed to compile. Check installation and SKXShaders.log")
 					.c_str());
 
 			if (FeatureIssues::HasPotentialShaderModifyingFeatures()) {
@@ -304,7 +304,7 @@ void OverlayRenderer::RenderOverlay(
 	RenderShaderCompilationStatus(keyIdToString);
 	RenderShaderBlockingStatus();
 
-	// The Effects 11 editor and the Bottled Shaders menu are exclusive; the CS Editor hosts it.
+	// The Effects 11 editor and the SKX Shaders menu are exclusive; the CS Editor hosts it.
 	auto& effects11Editor = Effects11Editor::GetSingleton();
 	if (effects11Editor.IsOpen() && menu.IsOpen())
 		effects11Editor.Close(false);

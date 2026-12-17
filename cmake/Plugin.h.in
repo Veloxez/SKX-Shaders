@@ -20,7 +20,15 @@ namespace Plugin
 	inline constexpr auto NAME = "@PROJECT_NAME@"sv;
 
 	/// Product name shown to users. Branding only; never use it to build a path.
-	inline constexpr auto DISPLAY_NAME = "Bottled Shaders"sv;
+	inline constexpr auto DISPLAY_NAME = "SKX Shaders"sv;
+
+	/// SKX Shaders own version (shown in the menu). The engine VERSION above stays the
+	/// Bottled Shaders base version so presets and feature version checks keep working.
+	inline constexpr auto SKX_VERSION = "@SKX_VERSION@"sv;
+
+	/// Credits shown in the menu header tooltip.
+	inline constexpr auto SKX_AUTHOR = "Skrillex96"sv;
+	inline constexpr auto SKX_BASED_ON = "Bottled Shaders (InTheBottle), fork of Community Shaders (doodlum and contributors)"sv;
 
 	/// Full git describe string, e.g. "v1.4.11", "v1.4.11-3-gabcdef1", "v1.4.11-3-gabcdef1-dirty".
 	/// Matches "v{VERSION}" exactly on a clean tagged release build.

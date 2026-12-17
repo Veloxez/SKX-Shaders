@@ -32,6 +32,10 @@ endif()
 
 list(APPEND CMAKE_MODULE_PATH "${PROJECT_SOURCE_DIR}/cmake")
 
+# SKX Shaders version (separate from the engine VERSION above)
+file(STRINGS "${PROJECT_SOURCE_DIR}/skx-version.txt" SKX_VERSION LIMIT_COUNT 1)
+message(STATUS "SKX Shaders version: ${SKX_VERSION}")
+
 # ########################################################################################################################
 # ## Build options
 # ########################################################################################################################

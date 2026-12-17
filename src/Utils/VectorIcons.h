@@ -27,7 +27,7 @@ namespace Util::Icons
 	};
 
 	/** @brief Bottle logo width divided by its height. */
-	inline constexpr float kBottleAspect = 0.3689f;
+	inline constexpr float kBottleAspect = 0.6904f;
 
 	/**
 	 * @brief Draws the bottle logo as line art.

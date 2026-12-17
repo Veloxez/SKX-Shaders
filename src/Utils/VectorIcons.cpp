@@ -8,24 +8,24 @@
 
 namespace
 {
-	// Bottle outline, normalised so height == 1; width == kBottleAspect.
-	constexpr std::array<ImVec2, 33> kBottleOutline = { {
-		ImVec2(0.2438f, 0.0098f), ImVec2(0.2586f, 0.0465f), ImVec2(0.2594f, 0.1682f),
-		ImVec2(0.2646f, 0.2165f), ImVec2(0.2825f, 0.2437f), ImVec2(0.3452f, 0.2961f),
-		ImVec2(0.3612f, 0.3322f), ImVec2(0.3684f, 0.3958f), ImVec2(0.3689f, 0.4821f),
-		ImVec2(0.3668f, 0.7342f), ImVec2(0.3602f, 0.8924f), ImVec2(0.3481f, 0.9448f),
-		ImVec2(0.3373f, 0.9595f), ImVec2(0.3179f, 0.9739f), ImVec2(0.2518f, 0.9932f),
-		ImVec2(0.1429f, 0.9992f), ImVec2(0.0859f, 0.9881f), ImVec2(0.0390f, 0.9710f),
-		ImVec2(0.0132f, 0.9481f), ImVec2(0.0034f, 0.9233f), ImVec2(0.0007f, 0.8587f),
-		ImVec2(0.0173f, 0.6572f), ImVec2(0.0101f, 0.4469f), ImVec2(0.0144f, 0.3723f),
-		ImVec2(0.0200f, 0.3267f), ImVec2(0.0286f, 0.3073f), ImVec2(0.0917f, 0.2513f),
-		ImVec2(0.1094f, 0.2197f), ImVec2(0.1139f, 0.0568f), ImVec2(0.1267f, 0.0232f),
-		ImVec2(0.1412f, 0.0095f), ImVec2(0.1624f, 0.0020f), ImVec2(0.2137f, 0.0007f) } };
+	// SKX Shaders logo: blood drop outline, normalised so height == 1; width == kBottleAspect.
+	// (Replaces the Bottled Shaders bottle, whose artwork is not licensed for forks.)
+	constexpr std::array<ImVec2, 40> kBottleOutline = { {
+		ImVec2(0.3452f, 0.0000f), ImVec2(0.3465f, 0.0062f), ImVec2(0.3531f, 0.0245f), ImVec2(0.3673f, 0.0545f),
+		ImVec2(0.3901f, 0.0955f), ImVec2(0.4212f, 0.1464f), ImVec2(0.4595f, 0.2061f), ImVec2(0.5029f, 0.2730f),
+		ImVec2(0.5484f, 0.3455f), ImVec2(0.5928f, 0.4218f), ImVec2(0.6324f, 0.5000f), ImVec2(0.6638f, 0.5782f),
+		ImVec2(0.6840f, 0.6545f), ImVec2(0.6904f, 0.7270f), ImVec2(0.6815f, 0.7939f), ImVec2(0.6567f, 0.8536f),
+		ImVec2(0.6164f, 0.9045f), ImVec2(0.5622f, 0.9455f), ImVec2(0.4967f, 0.9755f), ImVec2(0.4230f, 0.9938f),
+		ImVec2(0.3452f, 1.0000f), ImVec2(0.2674f, 0.9938f), ImVec2(0.1937f, 0.9755f), ImVec2(0.1282f, 0.9455f),
+		ImVec2(0.0740f, 0.9045f), ImVec2(0.0337f, 0.8536f), ImVec2(0.0089f, 0.7939f), ImVec2(0.0000f, 0.7270f),
+		ImVec2(0.0064f, 0.6545f), ImVec2(0.0266f, 0.5782f), ImVec2(0.0580f, 0.5000f), ImVec2(0.0977f, 0.4218f),
+		ImVec2(0.1420f, 0.3455f), ImVec2(0.1875f, 0.2730f), ImVec2(0.2309f, 0.2061f), ImVec2(0.2692f, 0.1464f),
+		ImVec2(0.3003f, 0.0955f), ImVec2(0.3231f, 0.0545f), ImVec2(0.3373f, 0.0245f), ImVec2(0.3439f, 0.0062f) } };
 
-	constexpr std::array<ImVec2, 8> kBottleCap = { {
-		ImVec2(0.1592f, 0.0560f), ImVec2(0.1621f, 0.0422f), ImVec2(0.1714f, 0.0331f),
-		ImVec2(0.2160f, 0.0314f), ImVec2(0.2122f, 0.0490f), ImVec2(0.2019f, 0.0580f),
-		ImVec2(0.1803f, 0.0606f), ImVec2(0.1592f, 0.0560f) } };
+	// Highlight arc inside the drop (drawn open, not closed).
+	constexpr std::array<ImVec2, 7> kBottleCap = { {
+		ImVec2(0.1573f, 0.7484f), ImVec2(0.1756f, 0.7860f), ImVec2(0.2013f, 0.8189f), ImVec2(0.2334f, 0.8458f),
+		ImVec2(0.2703f, 0.8654f), ImVec2(0.3105f, 0.8770f), ImVec2(0.3522f, 0.8799f) } };
 
 	// The action icons are transcribed from 24x24 artwork with a 2px stroke.
 	constexpr float kSourceGrid = 24.0f;
@@ -173,7 +173,7 @@ namespace Util::Icons
 			std::array<ImVec2, kBottleCap.size()> cap{};
 			for (size_t i = 0; i < kBottleCap.size(); ++i)
 				cap[i] = ImVec2(topLeft.x + kBottleCap[i].x * height, topLeft.y + kBottleCap[i].y * height);
-			StrokePolyline(drawList, cap.data(), static_cast<int>(cap.size()), color, stroke * 0.8f, true);
+			StrokePolyline(drawList, cap.data(), static_cast<int>(cap.size()), color, stroke * 0.8f, false);
 		}
 	}
 

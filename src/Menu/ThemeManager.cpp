@@ -972,9 +972,9 @@ void ThemeManager::CreateDefaultThemeFiles()
 	auto defaultThemeFile = themesDir / "Default.json";
 	constexpr std::string_view defaultTheme = R"({
 	"DisplayName": "Default Theme",
-	"Description": "Default Bottled Shaders theme",
+	"Description": "Default SKX Shaders theme",
 	"Version": "1.0",
-	"Author": "Bottled Shaders",
+	"Author": "SKX Shaders",
 	"Theme": {
 		"UseSimplePalette": true,
 		"Palette": {

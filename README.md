@@ -1,22 +1,16 @@
-[![Latest Release](https://img.shields.io/github/v/release/community-shaders/skyrim-community-shaders)](https://github.com/community-shaders/skyrim-community-shaders/releases)
-[![License](https://img.shields.io/github/license/community-shaders/skyrim-community-shaders)](./COPYING.txt)
-[![Last Commit](https://img.shields.io/github/last-commit/community-shaders/skyrim-community-shaders)](https://github.com/community-shaders/skyrim-community-shaders/commits)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/community-shaders/skyrim-community-shaders/release-build.yaml?event=release)](https://github.com/community-shaders/skyrim-community-shaders/actions)
-[![Discord](https://img.shields.io/discord/1080142797870485606?label=discord&logo=discord&color=5865F2)](https://discord.com/invite/nkrQybAsyy)
-[![Open Issues](https://img.shields.io/github/issues/community-shaders/skyrim-community-shaders)](https://github.com/community-shaders/skyrim-community-shaders/issues)
-[![Contributors](https://img.shields.io/github/contributors/community-shaders/skyrim-community-shaders)](https://github.com/community-shaders/skyrim-community-shaders/graphs/contributors)
-[![Stars](https://img.shields.io/github/stars/community-shaders/skyrim-community-shaders?style=social)](https://github.com/community-shaders/skyrim-community-shaders/stargazers)
+# SKX Shaders
 
-![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/community-shaders/skyrim-community-shaders?utm_source=oss&utm_medium=github&utm_campaign=community-shaders%2Fskyrim-community-shaders&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
+Fork of [Bottled Shaders](https://github.com/InTheBottle/Bottled-Shaders) (by InTheBottle), itself a fork of
+[Community Shaders](https://github.com/community-shaders/skyrim-community-shaders) (by doodlum and contributors).
+SKX Shaders changes by **Skrillex96**. Not affiliated with or endorsed by the Community Shaders team or Bottled Shaders.
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/doodlum/skyrim-community-shaders)
+SKSE core plugin for advanced graphics in Skyrim SE 1.5.97 and AE. It is a drop-in replacement for Bottled Shaders:
+same DLL name (`CommunityShaders.dll`) and settings folders, so existing settings and presets keep working.
+Install one or the other, never both.
 
-# Bottled Shaders
-
-SKSE core plugin for community-driven advanced graphics modifications.
-
-[Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
-[User Wiki](https://modding.wiki/en/skyrim/developers/community-shaders)
+- SKX version: see `skx-version.txt` (shown in the menu title). Engine base version: `project(VERSION ...)` in `CMakeLists.txt`.
+- Build: GitHub Actions workflow `.github/workflows/skx-build.yaml` (artifact `SKX_Shaders-v<version>`).
+- License: GPL-3.0 with the Modding and Linking exceptions (`COPYING.txt`, `EXCEPTIONS.md`). Credits: `package/SKSE/Plugins/CommunityShaders/Licenses/CREDITS-SKX.md`.
 
 ## Requirements
 
@@ -225,7 +219,7 @@ Shaders are [GPL-3.0 with exceptions](#default) unless a file carries its own li
 
 ### Icons
 
-- [Bottled Shaders Logo](package/Interface/CommunityShaders/Icons/Community%20Shaders%20Logo/) is not covered by the GPL-3.0 license. It is provided solely for personal use (e.g., building from source) and may only be used in unmodified form. There is no license for any other purpose or to distribute the logo. No trademark license is granted for the logo. Any use not expressly permitted is prohibited without the express written consent of the Community Shaders team.
+- The Community Shaders logo is not covered by the GPL-3.0 license. It is provided solely for personal use (e.g., building from source) and may only be used in unmodified form. There is no license for any other purpose or to distribute the logo. No trademark license is granted for the logo. Any use not expressly permitted is prohibited without the express written consent of the Community Shaders team.
 
 ### Trademarks
 

@@ -1,0 +1,65 @@
+name: SKX Shaders build
+
+# Compile SKX Shaders (fork of Bottled Shaders) for Skyrim SE 1.5.97 / AE.
+# The artifact name carries the SKX version from skx-version.txt.
+
+on:
+    push:
+        branches: [skx-shaders]
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+concurrency:
+    group: skx-build-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    build:
+        name: Build SKX Shaders
+        runs-on: windows-2025
+        timeout-minutes: 240
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v6
+              with:
+                  submodules: recursive
+                  persist-credentials: false
+
+            - name: Read SKX version
+              shell: pwsh
+              run: |
+                  $v = (Get-Content skx-version.txt -TotalCount 1).Trim()
+                  if (-not $v) { throw "skx-version.txt is empty" }
+                  "SKX_VER=$v" | Out-File -FilePath $env:GITHUB_ENV -Append
+                  Write-Host "SKX Shaders v$v"
+
+            - name: Setup Build Environment
+              uses: ./.github/actions/setup-build-environment
+              with:
+                  cache-key-suffix: "skx"
+                  cmake-preset: ALL
+                  build-dir: build/ALL
+
+            - name: Build using run-cmake
+              uses: lukka/run-cmake@v10
+              with:
+                  configurePreset: ALL
+                  buildPreset: ALL
+
+            - name: Check the mod folder
+              shell: pwsh
+              run: |
+                  $dll = "build/ALL/aio/SKSE/Plugins/CommunityShaders.dll"
+                  if (-not (Test-Path $dll)) { throw "CommunityShaders.dll missing from build/ALL/aio" }
+                  $info = (Get-Item $dll).VersionInfo
+                  Write-Host "DLL: $($info.ProductName) / $($info.FileDescription)"
+                  Get-ChildItem build/ALL/aio -Directory | ForEach-Object { Write-Host " - $($_.Name)" }
+
+            - name: Upload SKX Shaders mod folder
+              uses: actions/upload-artifact@v7
+              with:
+                  name: SKX_Shaders-v${{ env.SKX_VER }}
+                  path: build/ALL/aio/
+                  retention-days: 30
