@@ -19,7 +19,7 @@
     "COD Bloom": {
         "enabled": true,
         "settings": {
-            "BlendFactor": 0.03,
+            "BlendFactor": 0.02,
             "MipBlendFactor": [
                 1.0,
                 1.0,
@@ -30,7 +30,7 @@
                 1.0,
                 0.0
             ],
-            "Threshold": 2.0,
+            "Threshold": 2.5,
             "UpsampleRadius": 5.0
         }
     },
@@ -55,16 +55,16 @@
                 0.0
             ],
             "contrast": [
-                1.12,
-                1.12,
-                1.12,
+                1.06,
+                1.06,
+                1.06,
                 0.0
             ],
             "currentTonemapper": "GT7",
             "enableTonemap": true,
             "exposureTemperatureTint": [
                 1.0,
-                52.0,
+                63.0,
                 0.0,
                 0.0
             ],
@@ -88,9 +88,9 @@
                 0.0
             ],
             "highlightsGain": [
-                1.1,
-                0.98,
-                0.84,
+                1.08,
+                0.99,
+                0.82,
                 0.0
             ],
             "highlightsOffset": [
@@ -114,9 +114,9 @@
             ],
             "logType": 0,
             "midtonesGain": [
+                1.03,
                 1.0,
-                0.99,
-                0.97,
+                0.94,
                 0.0
             ],
             "midtonesOffset": [
@@ -128,19 +128,19 @@
             "oklchColorMixer": [
                 [
                     0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
                     1.1,
                     0.0,
                     0.0
                 ],
                 [
                     0.0,
-                    1.15,
-                    0.0,
-                    0.0
-                ],
-                [
-                    0.0,
-                    1.0,
+                    0.95,
                     0.0,
                     0.0
                 ],
@@ -152,25 +152,25 @@
                 ],
                 [
                     0.0,
-                    0.7,
-                    0.0,
+                    0.6,
+                    -0.05,
                     0.0
                 ],
                 [
                     0.0,
-                    1.0,
-                    0.0,
+                    0.6,
+                    -0.05,
                     0.0
                 ],
                 [
                     0.0,
-                    1.0,
+                    0.85,
                     0.0,
                     0.0
                 ]
             ],
             "oklchSaturation": [
-                0.85,
+                0.95,
                 1.0,
                 0.0,
                 0.0
@@ -189,9 +189,9 @@
             ],
             "processColorSpace": 5,
             "shadowsGain": [
-                0.94,
-                0.95,
-                0.98,
+                1.02,
+                0.97,
+                0.9,
                 0.0
             ],
             "shadowsHighlightsRange": [
@@ -277,7 +277,7 @@
                 -2.0,
                 6.0
             ],
-            "ExposureCompensation": -0.6,
+            "ExposureCompensation": -0.5,
             "PurkinjeMaxEV": -1.0,
             "PurkinjeStartEV": 1.5,
             "PurkinjeStrength": 0.0
@@ -423,14 +423,14 @@
             "BlurredLuminanceKernelSize": 50.0,
             "DetailStrength": 1.0,
             "Exposure": 0.699999988079071,
-            "HighlightContrast": 0.55,
+            "HighlightContrast": 0.6,
             "HighlightThreshold": 1.0,
             "HighlightThresholdStrength": 1.0,
             "MiddleGreyBias": 0.0,
-            "ShadowContrast": 0.8,
+            "ShadowContrast": 0.75,
             "ShadowThreshold": 1.0,
             "ShadowThresholdStrength": 1.0,
-            "Strength": 1.0
+            "Strength": 0.85
         }
     },
     "Motion Blur": {
@@ -462,7 +462,7 @@
             "FresnelExponent": 0.0,
             "GratingCount": 200,
             "GratingStrength": 0.5,
-            "Intensity": 0.06,
+            "Intensity": 0.05,
             "KernelScale": 1.0,
             "PSFNoiseFloor": 0.0010000000474974513,
             "PSFSharpness": 0.49000000953674316,
@@ -490,7 +490,7 @@
     "Vignette": {
         "enabled": true,
         "settings": {
-            "FocalLength": 0.8,
+            "FocalLength": 0.85,
             "Power": 3.0
         }
     }

@@ -1,0 +1,16 @@
+{
+    "name": "SKX Dark Medieval Warmth",
+    "type": "Baseline",
+    "version": "0.1.0",
+    "author": "Skrillex96",
+    "description": "Style SKX de base par Skrillex96 : sombre, chaud pis cinématique. Pierre brune, feux et torches orange dorés, ombres détaillées, pas de bleu froid. Pour intérieurs, donjons, tavernes pis nuits dehors. Version psky (ciel physique).",
+    "tags": [
+        "SKX",
+        "Post Processing",
+        "Dark Medieval Warmth"
+    ],
+    "csVersion": "2.0.0",
+    "requiredFeatures": [
+        "PostProcessing"
+    ]
+}

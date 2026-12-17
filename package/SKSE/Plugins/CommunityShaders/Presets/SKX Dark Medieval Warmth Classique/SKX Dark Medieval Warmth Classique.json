@@ -1,0 +1,16 @@
+{
+    "name": "SKX Dark Medieval Warmth Classique",
+    "type": "Baseline",
+    "version": "0.1.0",
+    "author": "Skrillex96",
+    "description": "Même style Dark Medieval Warmth, version pour le ciel de base (sans ciel physique).",
+    "tags": [
+        "SKX",
+        "Post Processing",
+        "Dark Medieval Warmth"
+    ],
+    "csVersion": "2.0.0",
+    "requiredFeatures": [
+        "PostProcessing"
+    ]
+}
