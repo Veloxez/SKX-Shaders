@@ -10,6 +10,9 @@ Install one or the other, never both.
 
 - SKX version: see `skx-version.txt` (shown in the menu title). Engine base version: `project(VERSION ...)` in `CMakeLists.txt`.
 - Build: GitHub Actions workflow `.github/workflows/skx-build.yaml` (artifact `SKX_Shaders-v<version>`).
+- Built-in looks by Skrillex96 (Presets page): SKX Feu de Foyer (the default SKX style), SKX Ame Ancienne, SKX Taverne,
+  and their "Classique" variants for the vanilla sky.
+  They live in `package/SKSE/Plugins/CommunityShaders/Presets/`.
 - License: GPL-3.0 with the Modding and Linking exceptions (`COPYING.txt`, `EXCEPTIONS.md`). Credits: `package/SKSE/Plugins/CommunityShaders/Licenses/CREDITS-SKX.md`.
 
 ## Requirements

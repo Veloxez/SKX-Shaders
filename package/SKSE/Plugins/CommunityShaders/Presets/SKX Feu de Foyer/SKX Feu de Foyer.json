@@ -1,0 +1,15 @@
+{
+    "name": "SKX Feu de Foyer",
+    "type": "Baseline",
+    "version": "0.1.0",
+    "author": "Skrillex96",
+    "description": "Style SKX de base : pièce sombre, pierre grise un peu froide, le feu comme seule vraie lumière, flammes douces qui brûlent pas au blanc, lueur des braises. Version psky (ciel physique).",
+    "tags": [
+        "SKX",
+        "Post Processing"
+    ],
+    "csVersion": "2.0.0",
+    "requiredFeatures": [
+        "PostProcessing"
+    ]
+}

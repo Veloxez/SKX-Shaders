@@ -1,0 +1,15 @@
+{
+    "name": "SKX Taverne",
+    "type": "Baseline",
+    "version": "0.2.0",
+    "author": "Skrillex96",
+    "description": "Lumière chaude de feu de foyer pour les tavernes pis les intérieurs habités. Version psky (ciel physique).",
+    "tags": [
+        "SKX",
+        "Post Processing"
+    ],
+    "csVersion": "2.0.0",
+    "requiredFeatures": [
+        "PostProcessing"
+    ]
+}

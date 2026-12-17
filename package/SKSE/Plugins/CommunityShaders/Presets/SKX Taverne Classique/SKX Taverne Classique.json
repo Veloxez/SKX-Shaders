@@ -1,0 +1,15 @@
+{
+    "name": "SKX Taverne Classique",
+    "type": "Baseline",
+    "version": "0.2.0",
+    "author": "Skrillex96",
+    "description": "Même look Taverne, version pour le ciel de base (sans ciel physique).",
+    "tags": [
+        "SKX",
+        "Post Processing"
+    ],
+    "csVersion": "2.0.0",
+    "requiredFeatures": [
+        "PostProcessing"
+    ]
+}
